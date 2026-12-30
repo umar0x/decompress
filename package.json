@@ -56,7 +56,7 @@
     "brace-expansion": "^5.0.12",
     "esbuild": "^0.28.2",
     "glob": "^14.0.3",
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.31"
   },
   "allowScripts": {
     "fsevents": false,
